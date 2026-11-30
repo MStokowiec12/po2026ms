@@ -1,4 +1,4 @@
-package symulator;
+package main.java.agh.po.symulator;
 
 public class Sprzeglo extends Komponent{
     boolean stanSprzegla;
@@ -10,6 +10,6 @@ public class Sprzeglo extends Komponent{
         stanSprzegla = true;
     }
     void zwolnij(){
-        stanSprzegla = true;
+        stanSprzegla = false;
     }
 }

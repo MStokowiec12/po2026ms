@@ -1,4 +1,4 @@
-package symulator;
+package main.java.agh.po.symulator;
 
 public abstract class Komponent {
     private String producent;

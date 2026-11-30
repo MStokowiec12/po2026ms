@@ -1,4 +1,4 @@
-package agh.po.lab4;
+package main.java.agh.po.lab4;
 import static org.junit.jupiter.api.Assertions.*;
 
 class CodingbatTest {

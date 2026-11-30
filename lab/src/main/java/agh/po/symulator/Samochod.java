@@ -1,4 +1,4 @@
-package symulator;
+package main.java.agh.po.symulator;
 
 public class Samochod {
     private Silnik silnik;
@@ -21,5 +21,11 @@ public class Samochod {
     }
     void wylacz(){
         silnik.zatrzymaj();
+    }
+
+    public void wyswietlStan() {
+        System.out.println("Obroty silnika: " + silnik.obroty);
+        System.out.println("Aktualny bieg: " + skrzyniabiegow.aktualnyBieg);
+        System.out.println("Sprzeglo wcisniete: " + sprzeglo.stanSprzegla);
     }
 }

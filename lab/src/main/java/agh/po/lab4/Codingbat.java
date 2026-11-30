@@ -1,4 +1,4 @@
-package agh.po.lab4;
+package main.java.agh.po.lab4;
 
 public class Codingbat {
     public int[] makePi() {
