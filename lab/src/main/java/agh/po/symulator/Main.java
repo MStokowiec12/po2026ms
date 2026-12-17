@@ -1,11 +1,11 @@
-package main.java.agh.po.symulator;
+package agh.po.symulator;
 
 public class Main {
     public static void main(String[] args) {
         // 1. Utworzenie komponentów i obiektu klasy Samochod
         Silnik silnik = new Silnik("Mazda", "mx-5", 7500);
         Sprzeglo sprzeglo = new Sprzeglo("Sachs", "Standard");
-        SkrzyniaBiegow skrzynia = new SkrzyniaBiegow("Aisin", "Manual 6");
+        SkrzyniaBiegow skrzynia = new SkrzyniaBiegow("Aisin", "Manual 6", 6, sprzeglo);
         Pozycja pozycja = new Pozycja(0, 0);
 
         Samochod samochod = new Samochod(silnik, skrzynia, sprzeglo, pozycja);

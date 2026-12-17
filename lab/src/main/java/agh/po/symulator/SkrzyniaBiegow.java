@@ -1,20 +1,35 @@
-package main.java.agh.po.symulator;
+package agh.po.symulator;
 
-public class SkrzyniaBiegow extends Komponent{
+public class SkrzyniaBiegow extends Komponent {
     int aktualnyBieg;
     int iloscBiegow;
     Sprzeglo sprzeglo;
-    public SkrzyniaBiegow(String model, String producent){
-        super(model, producent);
+
+    public SkrzyniaBiegow(String producent, String model, int iloscBiegow, Sprzeglo sprzeglo) {
+        super(producent, model);
+        this.iloscBiegow = iloscBiegow;
+        this.sprzeglo = sprzeglo;
+        this.aktualnyBieg = 0; // luz
     }
-    void zwiekszBieg(){
-        if (aktualnyBieg < iloscBiegow && sprzeglo.stanSprzegla){
-            aktualnyBieg ++;
+
+    public void zwiekszBieg() {
+        if (!sprzeglo.isStanSprzegla()) {
+            throw new IllegalStateException("Najpierw wciśnij sprzęgło, żeby zwiększyć bieg!");
+        }
+        if (aktualnyBieg < iloscBiegow) {
+            aktualnyBieg++;
         }
     }
-    void zmniejszBieg(){
-        if (aktualnyBieg > 1 && sprzeglo.stanSprzegla){
-            aktualnyBieg --;
+
+    public void zmniejszBieg() {
+        if (!sprzeglo.isStanSprzegla()) {
+            throw new IllegalStateException("Najpierw wciśnij sprzęgło, żeby zmniejszyć bieg!");
+        }
+        if (aktualnyBieg > 0) {
+            aktualnyBieg--;
         }
     }
+
+    public int getAktualnyBieg() { return aktualnyBieg; }
+    public int getIloscBiegow() { return iloscBiegow; }
 }

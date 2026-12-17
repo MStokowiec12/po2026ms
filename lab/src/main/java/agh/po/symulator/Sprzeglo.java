@@ -1,15 +1,22 @@
-package main.java.agh.po.symulator;
+package agh.po.symulator;
 
-public class Sprzeglo extends Komponent{
+public class Sprzeglo extends Komponent {
     boolean stanSprzegla;
 
-    public Sprzeglo(String model, String producent){
-        super(model, producent);
+    public Sprzeglo(String producent, String model) {
+        super(producent, model);
+        this.stanSprzegla = false;
     }
-    void wcisnij(){
+
+    public void wcisnij() {
         stanSprzegla = true;
     }
-    void zwolnij(){
+
+    public void zwolnij() {
         stanSprzegla = false;
+    }
+
+    public boolean isStanSprzegla() {
+        return stanSprzegla;
     }
 }

@@ -1,4 +1,4 @@
-package main.java.agh.po.symulator;
+package agh.po.symulator;
 
 import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*;
